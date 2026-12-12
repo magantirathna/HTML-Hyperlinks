@@ -1,2 +1,15 @@
 # HTML-Hyperlinks
-Created a simple HTML project demonstrating hyperlinks using text and images. It includes clickable text links to visit Aditya University and clickable images that redirect users to a college image search page. This project helps understand the HTML `&lt;a>` and `&lt;img>` tags, along with their attributes.
+
+## Project Description
+Created a simple HTML project demonstrating hyperlinks using text and images.
+
+### Features
+- Text-based hyperlinks.
+- Image-based hyperlinks.
+- Opens links in a new tab.
+
+### Technologies Used
+- HTML5
+
+### Learning Outcome
+Learned how to use HTML anchor (`<a>`) and image (`<img>`) tags.
